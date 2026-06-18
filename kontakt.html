@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt | Zvuk Nostalgije</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header id="vrh">
+    <h1>Zvuk Nostalgije</h1>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Početna</a></li>
+            <li><a href="vinili.html">O vinilima</a></li>
+            <li><a href="izvodjaci.html">Poznati izvođači</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="naslovna-sekcija">
+    <h2>Kontaktirajte nas</h2>
+    <p>Imate pitanje ili predlog? Pošaljite nam poruku.</p>
+</section>
+
+<section class="kontakt-forma">
+
+    <form id="forma">
+
+        <label for="ime">Ime i prezime:</label>
+        <input type="text" id="ime" name="ime" required>
+
+        <label for="email">Email adresa:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="tema">Tema poruke:</label>
+        <select id="tema" name="tema">
+            <option>Vinilne ploče</option>
+            <option>Muzički izvođači</option>
+            <option>Predlog za sajt</option>
+            <option>Ostalo</option>
+        </select>
+
+        <label for="poruka">Poruka:</label>
+        <textarea id="poruka" name="poruka" rows="6" required></textarea>
+
+        <input type="submit" value="Pošalji">
+
+    </form>
+
+</section>
+
+<footer>
+    <a href="#vrh" class="vrh-dugme">Nazad na vrh</a>
+    <p>Zvuk Nostalgije 2026</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
